@@ -1,0 +1,318 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+/* ===========================
+   TO-DO APP
+=========================== */
+
+.todo-app{
+
+    width:100%;
+
+    max-width:700px;
+
+    background:#111827;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.45);
+
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.todo-app h1{
+
+    text-align:center;
+
+    color:#38bdf8;
+
+    margin-bottom:30px;
+
+    font-size:40px;
+
+}
+
+/* ===========================
+   INPUT SECTION
+=========================== */
+
+.input-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.input-section input{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    background:#1f2937;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+.input-section input::placeholder{
+
+    color:#9ca3af;
+
+}
+
+#addTaskBtn{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#addTaskBtn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   TASK LIST
+=========================== */
+
+#taskList{
+
+    list-style:none;
+
+}
+
+/* ===========================
+   TASK ITEM
+=========================== */
+
+.task{
+
+    background:#1f2937;
+
+    margin-bottom:15px;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.task-info{
+
+    flex:1;
+
+}
+
+.task-info h3{
+
+    color:white;
+
+    margin-bottom:8px;
+
+}
+
+.task-info p{
+
+    color:#cbd5e1;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   COMPLETED TASK
+=========================== */
+
+.completed h3{
+
+    text-decoration:line-through;
+
+    color:#22c55e;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.actions button{
+
+    border:none;
+
+    padding:10px 14px;
+
+    border-radius:8px;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.complete{
+
+    background:#22c55e;
+
+}
+
+.edit{
+
+    background:#f59e0b;
+
+}
+
+.delete{
+
+    background:#ef4444;
+
+}
+
+.actions button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:600px){
+
+.todo-app{
+
+padding:20px;
+
+}
+
+.todo-app h1{
+
+font-size:30px;
+
+}
+
+.task{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.actions{
+
+width:100%;
+
+justify-content:space-between;
+
+}
+
+.actions button{
+
+flex:1;
+
+}
+
+}
